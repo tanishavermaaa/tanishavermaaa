@@ -34,11 +34,13 @@ I build full-stack web apps with the MERN stack - focused on clean API design, r
 
 ### 📌 Featured Projects
 
-## 🌿 Ecotrackify
+**[Ecotrackify](https://github.com/tanishavermaaa/Ecotrackify)**
 
 > MERN · JWT · RBAC · node-cron · Recharts
 
 Full-stack carbon footprint tracker for individuals and businesses, with role-based access control, personalised goals, weekly challenges and communities. Secured with rate limiting and a self-built captcha, with scheduled reminders powered by node-cron.
+
+---
 
 **[Inventory Management System](https://github.com/tanishavermaaa/Inventory-Management-System)**
 > MERN · Socket.io · JWT · RBAC · Render + Netlify
@@ -51,8 +53,6 @@ Full-stack IMS with role-based access control, real-time order notifications, an
 > Node.js · Express · MongoDB · JWT · MVC
 
 REST API backend for managing menus, orders, and users. Handles 200+ concurrent requests with 99.2% uptime, JWT auth, and bcryptjs password hashing.
-
----
 
 
 ---
