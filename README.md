@@ -1,8 +1,7 @@
-<h1 align="center">Hey, I'm Tanisha 👋</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c9a7&height=230&section=header&text=Tanisha%20Verma&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20MERN%20Developer&descAlignY=60&descSize=20" alt="Tanisha Verma, Full-Stack MERN Developer"/>
 
 <p align="center">
-  <b>Full-Stack MERN Developer</b><br/>
-  Systems Engineer at Infosys &nbsp;·&nbsp; B.Tech IT, GCET (2026)
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Systems+Engineer+%40+Infosys;I+build+real-time+web+apps;Clean+APIs+%C2%B7+Secure+auth;B.Tech+IT%2C+GCET+2026" alt="Systems Engineer at Infosys, building real-time web apps"/>
 </p>
 
 <p align="center">
@@ -11,54 +10,62 @@
   <a href="https://leetcode.com/u/tanisha_vermaa/"><img src="https://img.shields.io/badge/LeetCode_1496-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode rating 1496"/></a>
 </p>
 
----
+## 👩‍💻 `whoami`
 
-### 👩‍💻 About me
+```js
+const tanisha = {
+  role: "Systems Engineer @ Infosys",
+  stack: ["MongoDB", "Express", "React", "Node.js"],
+  focus: ["clean API design", "real-time features", "secure authentication"],
+  shipped: "a freelance production platform",
+  offHours: "solving problems on LeetCode",
+};
+```
 
-I build full-stack web applications with the MERN stack, with a focus on clean API design, real-time features and secure authentication.
-
-- 💼 Systems Engineer at Infosys, where I also interned
-- 🚀 Shipped a freelance production platform
-- 🧩 Solve problems on LeetCode in my spare time
-
----
-
-### 🛠️ Tech stack
-
-| Area | Technologies |
-|---|---|
-| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
-| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
-
----
-
-### 📌 Featured projects
-
-#### 🌿 [Ecotrackify](https://github.com/tanishavermaaa/Ecotrackify)
-`MERN` `JWT` `RBAC` `node-cron` `Recharts`
-
-Carbon footprint tracker for individuals and businesses, with personalised goals, weekly challenges and communities. Includes rate limiting, a self-built captcha and scheduled reminders.
-
-#### 📦 [Inventory Management System](https://github.com/tanishavermaaa/Inventory-Management-System)
-`MERN` `Socket.io` `JWT` `RBAC` `Render + Netlify`
-
-Ordering and restocking workflow for admins, employees and suppliers, with role-based dashboards and real-time order notifications.
-
-#### 🍽️ [Online Restaurant Platform](https://github.com/tanishavermaaa/Restaurant-Project)
-`Node.js` `Express` `MongoDB` `JWT` `MVC`
-
-REST API for managing menus, orders and users, with JWT authentication and bcryptjs password hashing. Handles 200+ concurrent requests with 99.2% uptime.
-
----
-
-### 📊 GitHub stats
+## ⚡ Tech arsenal
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=tanishavermaaa&theme=tokyonight&hide_border=true" height="160" alt="GitHub streak"/>
+  <img src="https://skillicons.dev/icons?i=js,java,react,nodejs,express,mongodb,mysql,git,figma&perline=9" alt="JavaScript, Java, React, Node.js, Express, MongoDB, MySQL, Git, Figma"/>
 </p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tanishavermaaa&style=flat-square&color=blue" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 </p>
+
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🌿 Ecotrackify</h3>
+      <p>Carbon footprint tracker for individuals and businesses, with personalised goals, weekly challenges and communities. Includes rate limiting, a self-built captcha and scheduled reminders.</p>
+      <p><code>MERN</code> <code>JWT</code> <code>RBAC</code> <code>node-cron</code> <code>Recharts</code></p>
+      <p align="center"><a href="https://github.com/tanishavermaaa/Ecotrackify"><img src="https://img.shields.io/badge/View_Code-00C9A7?style=for-the-badge&logo=github&logoColor=white" alt="Ecotrackify code"/></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📦 Inventory Management</h3>
+      <p>Ordering and restocking workflow for admins, employees and suppliers, with role-based dashboards and real-time order notifications.</p>
+      <p><code>MERN</code> <code>Socket.io</code> <code>JWT</code> <code>RBAC</code></p>
+      <p align="center"><a href="https://github.com/tanishavermaaa/Inventory-Management-System"><img src="https://img.shields.io/badge/View_Code-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="Inventory code"/></a> <a href="https://inventorymngt.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-00C9A7?style=for-the-badge&logo=netlify&logoColor=white" alt="Inventory live demo"/></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3 align="center">🍽️ Online Restaurant Platform</h3>
+      <p align="center">REST API for menus, orders and users, with JWT authentication and bcryptjs password hashing. Handles 200+ concurrent requests with 99.2% uptime.</p>
+      <p align="center"><code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code> <code>MVC</code></p>
+      <p align="center"><a href="https://github.com/tanishavermaaa/Restaurant-Project"><img src="https://img.shields.io/badge/View_Code-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="Restaurant code"/></a></p>
+    </td>
+  </tr>
+</table>
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tanishavermaaa&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak"/>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tanishavermaaa&style=for-the-badge&color=00c9a7" alt="Profile views"/>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,50:2c5364,100:0f2027&height=120&section=footer" alt=""/>
